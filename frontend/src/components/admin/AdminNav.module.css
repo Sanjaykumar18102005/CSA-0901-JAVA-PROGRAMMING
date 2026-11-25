@@ -1,0 +1,33 @@
+.adminNav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow-x: auto;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 12px;
+  margin-bottom: 28px;
+  scrollbar-width: thin;
+}
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 14px;
+  font-size: 12px;
+  font-weight: 550;
+  color: #64765e;
+  border-radius: 7px;
+  white-space: nowrap;
+  transition: background var(--transition-fast);
+}
+.navLink:hover {
+  color: #315d37;
+  background: #f1f6ec;
+}
+.activeLink {
+  background: #e7f1de;
+  color: #2c6137;
+  font-weight: 700;
+}

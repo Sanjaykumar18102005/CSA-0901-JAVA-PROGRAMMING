@@ -1,0 +1,21 @@
+.textureWrapper {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--vestige-parchment);
+}
+.desk {
+  background: #edf4e8;
+}
+.grainOverlay,
+.vignetteOverlay {
+  display: none;
+}
+.contentLayer {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+}

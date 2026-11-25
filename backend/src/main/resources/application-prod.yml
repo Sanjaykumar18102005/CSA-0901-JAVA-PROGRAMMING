@@ -1,0 +1,16 @@
+server:
+  port: ${PORT:8080}
+
+spring:
+  flyway:
+    enabled: true
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+
+logging:
+  level:
+    root: INFO
+    com.vestige: INFO
+    org.springframework.web: WARN

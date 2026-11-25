@@ -1,0 +1,60 @@
+.seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  user-select: none;
+  flex-shrink: 0;
+}
+.innerRing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.label {
+  font-size: 8px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  margin-top: 3px;
+}
+.sm {
+  min-width: 42px;
+  height: 42px;
+  padding: 7px 10px;
+  border-radius: 10px;
+}
+.md {
+  min-width: 58px;
+  height: 58px;
+  padding: 10px 12px;
+}
+.lg {
+  min-width: 70px;
+  height: 70px;
+  padding: 12px 14px;
+}
+.gold {
+  background: #edf5e5;
+  color: #315d39;
+}
+.espresso {
+  background: #e6eee0;
+  color: #365e3e;
+}
+.olive,
+.moss {
+  background: #3c7953;
+  color: white;
+}
+.rust {
+  background: #fff0ee;
+  color: #a73535;
+}

@@ -1,0 +1,91 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #214f38;
+}
+.mark {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  background: #e8f2df;
+  padding: 5px;
+  color: #326c45;
+}
+.mark svg {
+  width: 100%;
+  height: 100%;
+}
+.words {
+  display: flex;
+  flex-direction: column;
+}
+.wordmark {
+  font-family: var(--font-ui);
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  line-height: 1.15;
+}
+.wordmark > span {
+  color: #6c9f55;
+}
+.tagline {
+  font-size: 10px;
+  font-weight: 450;
+  color: #6a7e6e;
+  margin-top: 5px;
+  letter-spacing: 0.01em;
+}
+.vertical {
+  flex-direction: column;
+  text-align: center;
+}
+.badge {
+  padding: 8px 12px;
+  border: 1px solid #dfe7da;
+  border-radius: 12px;
+}
+.sm .mark {
+  width: 30px;
+  height: 30px;
+}
+.sm .wordmark {
+  font-size: 23px;
+}
+.lg .mark {
+  width: 45px;
+  height: 45px;
+}
+.lg .wordmark {
+  font-size: 33px;
+}
+.xl .mark {
+  width: 58px;
+  height: 58px;
+}
+.xl .wordmark {
+  font-size: 42px;
+}
+.gold {
+  color: #d7efba;
+}
+@media (max-width: 440px) {
+  .logo {
+    gap: 6px;
+  }
+  .md .wordmark {
+    font-size: 24px;
+  }
+  .md .mark {
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+  }
+}
+
+@media (max-width: 360px) {
+  .md .mark { display: none; }
+}

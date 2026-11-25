@@ -1,0 +1,112 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  letter-spacing: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  position: relative;
+  text-decoration: none;
+  user-select: none;
+  transition:
+    background var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+.sm {
+  padding: 8px 13px;
+  font-size: 12px;
+  min-height: 36px;
+}
+.md {
+  padding: 12px 20px;
+  font-size: 13px;
+  min-height: 44px;
+}
+.lg {
+  padding: 15px 25px;
+  font-size: 14px;
+  min-height: 50px;
+}
+.primary,
+.ornate {
+  background: #286443;
+  color: #fff;
+  border: 1px solid #286443;
+}
+.primary:hover:not(:disabled),
+.ornate:hover:not(:disabled) {
+  background: #1b4e32;
+  box-shadow: var(--shadow-paper-md);
+}
+.secondary {
+  background: #edf4e6;
+  color: #365f3b;
+  border: 1px solid #d9e5d0;
+}
+.secondary:hover:not(:disabled) {
+  background: #e0edda;
+}
+.success,
+.olive {
+  background: #377c52;
+  color: #fff;
+  border: 1px solid #377c52;
+}
+.success:hover:not(:disabled),
+.olive:hover:not(:disabled) {
+  background: #25613e;
+}
+.danger {
+  background: #b33838;
+  color: white;
+  border: 1px solid #b33838;
+}
+.danger:hover:not(:disabled) {
+  background: #972c2c;
+}
+.outline {
+  background: transparent;
+  color: #31543a;
+  border: 1px solid #cfddc6;
+}
+.outline:hover:not(:disabled) {
+  background: #edf4e7;
+}
+.ghost {
+  background: transparent;
+  color: #61715e;
+  border: 1px solid transparent;
+}
+.ghost:hover:not(:disabled) {
+  background: #edf3e8;
+  color: #28412e;
+}
+.button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.spinner {
+  width: 15px;
+  height: 15px;
+  border: 2px solid #ffffff40;
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.iconWrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.label {
+  display: inline-block;
+}

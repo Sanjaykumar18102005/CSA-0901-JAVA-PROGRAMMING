@@ -1,0 +1,5 @@
+# Flyway creates and updates a fresh Railway PostgreSQL schema. Hibernate verifies it.
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}

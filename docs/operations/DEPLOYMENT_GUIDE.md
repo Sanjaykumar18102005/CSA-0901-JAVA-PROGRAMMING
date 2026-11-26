@@ -34,13 +34,13 @@ This guide provides step-by-step instructions to deploy VESTIGE to production on
 4. Add **Environment Variables**:
    - `SPRING_PROFILES_ACTIVE`: `prod`
    - `PORT`: `8080` (or Render default)
-   - `DB_URL`: `jdbc:postgresql://db.lfuiulqzggwpsqxjbtek.supabase.co:5432/postgres?sslmode=require`
-   - `DB_USERNAME`: `postgres`
+   - `DB_URL`: `jdbc:postgresql://aws-0-ap-south-1.pooler.supabase.com:5432/postgres?sslmode=require`
+   - `DB_USERNAME`: `postgres.lfuiulqzggwpsqxjbtek`
    - `DB_PASSWORD`: `192324150@Sk0649`
    - `SUPABASE_URL`: `https://lfuiulqzggwpsqxjbtek.supabase.co`
    - `SUPABASE_SERVICE_ROLE_KEY`: *(Your private Supabase service-role secret key)*
    - `SUPABASE_JWKS_URL`: `https://lfuiulqzggwpsqxjbtek.supabase.co/auth/v1/.well-known/jwks.json`
-   - `CORS_ALLOWED_ORIGINS`: `https://<your-vercel-domain>.vercel.app,https://<your-custom-domain>`
+   - `CORS_ALLOWED_ORIGINS`: `https://vestige123.vercel.app,http://localhost:5173`
    - `RAZORPAY_KEY_ID`: *(Your Razorpay Key ID)*
    - `RAZORPAY_KEY_SECRET`: *(Your Razorpay Secret Key)*
    - `RAZORPAY_WEBHOOK_SECRET`: *(Your Razorpay Webhook Secret)*

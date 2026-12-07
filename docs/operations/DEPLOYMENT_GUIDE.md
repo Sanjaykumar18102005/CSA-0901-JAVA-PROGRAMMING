@@ -34,7 +34,7 @@ This guide provides step-by-step instructions to deploy VESTIGE to production on
 4. Add **Environment Variables**:
    - `SPRING_PROFILES_ACTIVE`: `prod`
    - `PORT`: `8080` (or Render default)
-   - `DB_URL`: `jdbc:postgresql://aws-0-ap-south-1.pooler.supabase.com:5432/postgres?sslmode=require`
+   - `DB_URL`: `jdbc:postgresql://aws-1-ap-northeast-1.pooler.supabase.com:5432/postgres?sslmode=require`
    - `DB_USERNAME`: `postgres.lfuiulqzggwpsqxjbtek`
    - `DB_PASSWORD`: `192324150@Sk0649`
    - `SUPABASE_URL`: `https://lfuiulqzggwpsqxjbtek.supabase.co`
